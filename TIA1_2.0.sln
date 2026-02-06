@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TIA1_2.0", "TIA1_2.0\TIA1_2.0.csproj", "{A33986B4-58DD-4EC7-9AAA-ED7DAF1A09DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A33986B4-58DD-4EC7-9AAA-ED7DAF1A09DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A33986B4-58DD-4EC7-9AAA-ED7DAF1A09DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A33986B4-58DD-4EC7-9AAA-ED7DAF1A09DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A33986B4-58DD-4EC7-9AAA-ED7DAF1A09DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92E96B15-01E3-4F0B-8978-F8AB2929EBA2}
+	EndGlobalSection
+EndGlobal
